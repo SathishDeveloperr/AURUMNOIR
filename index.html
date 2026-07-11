@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURUM &amp; NOIR — Eclipse</title>
+<meta name="description" content="Eclipse. A tourbillon chronograph in grade-5 titanium. Edition of 88.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══════════ PRELOADER ═══════════ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__mark">A&nbsp;<span>&amp;</span>&nbsp;N</div>
+  <div class="preloader__bar"><i id="preloaderBar"></i></div>
+</div>
+
+<!-- ═══════════ NAV ═══════════ -->
+<header class="nav" id="nav">
+  <div class="nav__brand">AURUM &amp; NOIR</div>
+  <div class="nav__right"><span class="nav__loc">Genève</span><a href="#waitlist" class="nav__cta" data-scrollto>Private waitlist</a></div>
+</header>
+
+<main id="main">
+
+  <!-- ═══════════ 1 · HERO ORBIT ═══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__stage">
+      <canvas class="seq-canvas" id="canvasOrbit" aria-label="Eclipse watch rotating"></canvas>
+      <div class="hero__vignette"></div>
+      <div class="hero__content">
+        <p class="hero__over" id="heroOver">Aurum &amp; Noir · Genève · MMXXVI</p>
+        <h1 class="hero__title" id="heroTitle" aria-label="ECLIPSE">
+          <span>E</span><span>C</span><span>L</span><span>I</span><span>P</span><span>S</span><span>E</span>
+        </h1>
+        <p class="hero__sub" id="heroSub">The tourbillon chronograph.</p>
+      </div>
+      <div class="hero__scrollcue" id="scrollCue"><span></span>Scroll</div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 2 · CRAFTED IN DARKNESS ═══════════ -->
+  <section class="story" id="story">
+    <p class="story__kicker" data-reveal>Chapter I</p>
+    <h2 class="story__title" data-reveal>Crafted in&nbsp;Darkness</h2>
+    <div class="story__lines">
+      <p data-reveal>Eight years. One movement.</p>
+      <p data-reveal>Assembled in silence, above Geneva.</p>
+      <p data-reveal>Light was the last thing we&nbsp;added.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 3 · MACRO DETAILS ═══════════ -->
+  <section class="macro" id="macro">
+    <div class="macro__stage">
+      <canvas class="seq-canvas" id="canvasMacro" aria-label="Macro details of the dial"></canvas>
+      <div class="macro__vignette"></div>
+      <p class="macro__caption" id="macroCap1">Indices, engraved by&nbsp;hand.</p>
+      <p class="macro__caption" id="macroCap2">The cage turns once a&nbsp;minute.</p>
+      <p class="macro__caption" id="macroCap3">Nothing is printed. Everything is&nbsp;cut.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 4 · EXPLODED ENGINEERING ═══════════ -->
+  <section class="exploded" id="exploded">
+    <div class="exploded__stage">
+      <canvas class="seq-canvas" id="canvasExploded" aria-label="Exploded view of the movement"></canvas>
+      <div class="exploded__vignette"></div>
+      <p class="exploded__kicker" id="explodedKicker">Chapter II — The Movement</p>
+      <div class="spec spec--1" id="spec1"><i></i><b>42&nbsp;mm</b><small>Grade-5 titanium</small></div>
+      <div class="spec spec--2" id="spec2"><i></i><b>72&nbsp;h</b><small>Power reserve</small></div>
+      <div class="spec spec--3" id="spec3"><i></i><b>217</b><small>Components</small></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 5 · EDITION ═══════════ -->
+  <section class="edition" id="edition">
+    <p class="edition__kicker" data-reveal>Chapter III</p>
+    <h2 class="edition__title" data-reveal>Edition of&nbsp;88</h2>
+    <p class="edition__price" data-reveal>$48,000</p>
+    <p class="edition__note" data-reveal>Each numbered. None repeated.</p>
+  </section>
+
+  <!-- ═══════════ 6 · WAITLIST ═══════════ -->
+  <section class="waitlist" id="waitlist">
+    <p class="waitlist__kicker" data-reveal>By application only</p>
+    <h2 class="waitlist__title" data-reveal>Request a private&nbsp;allocation</h2>
+    <form class="waitlist__form" id="waitlistForm" data-reveal autocomplete="off">
+      <input type="email" id="waitlistEmail" placeholder="Your email" required aria-label="Email address">
+      <button type="submit">Join the waitlist</button>
+    </form>
+    <p class="waitlist__done" id="waitlistDone">Noted. We will find&nbsp;you.</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div>AURUM &amp; NOIR</div>
+  <div class="footer__meta"><span>Genève · Est. MMXVIII</span><span>Eclipse — Réf. AN-88</span></div>
+</footer>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
